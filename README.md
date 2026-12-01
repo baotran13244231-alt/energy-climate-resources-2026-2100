@@ -28,3 +28,13 @@ No reuse license is granted by this release. Public access does not imply endors
 
 - Public JSON SHA-256: `6bf39e7cfb3dc27f3f00c122ed1c6afd5acd073ee3078556aaa0eeab986c6a6c`
 - The repository intentionally contains only this README and the final JSON; working drafts, execution logs, prompts, credentials, and raw evidence extracts are excluded.
+
+## Bản biên tập trên Zenodo / Edited edition on Zenodo
+
+Bản biên tập **1.1.0-local**, được phát triển từ nguồn trong repository này, đã được lưu trên Zenodo. The edited edition **1.1.0-local**, derived from this repository, is archived on Zenodo.
+
+- DOI: [10.5281/zenodo.24715072](https://doi.org/10.5281/zenodo.24715072)
+
+DOI này định danh bản biên tập trên Zenodo, không phải các tệp nguồn giữ nguyên trong repository. Khi sử dụng nội dung đã biên tập, trích dẫn bản Zenodo; khi cần xác định chính xác nguồn, dẫn thêm commit Git tương ứng. Phạm vi quyền của bản Zenodo không thay đổi điều kiện tái sử dụng của repository hoặc tài liệu bên thứ ba.
+
+This DOI identifies the edited Zenodo edition, not the unchanged repository source files. Cite the Zenodo edition for the edited text and the relevant Git commit for exact source provenance. The Zenodo rights statement does not change this repository's or third-party reuse terms.
